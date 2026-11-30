@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Politique de confidentialité — PlumeFR</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #0f172a; background: #f8fafc; }
+    h1 { color: #065f46; border-bottom: 2px solid #10b981; padding-bottom: 8px; }
+    h2 { color: #1e293b; margin-top: 26px; }
+    .badge { display: inline-block; background: #d1fae5; color: #065f46; padding: 4px 10px; border-radius: 999px; font-weight: 700; font-size: 13px; }
+    code { background: #e2e8f0; padding: 2px 6px; border-radius: 4px; font-size: 90%; }
+  </style>
+</head>
+<body>
+  <span class="badge">Analyse 100 % Hors Ligne · Zéro Texte Collecté</span>
+  <h1>Politique de confidentialité — PlumeFR v2.1.0</h1>
+  <p><strong>Éditeur :</strong> Mohamed Ali Mathlouthi · <strong>Contact :</strong> contact.horlogeries@gmail.com</p>
+  <h2>1. Correction 100 % locale, zéro télémétrie</h2>
+  <p>PlumeFR analyse vos textes 100 % en local dans votre navigateur à partir de dictionnaires embarqués (Dicollecte / LEFFF / MyThes). Aucun texte saisi et aucune URL visitée ne sont jamais envoyés sur Internet. Aucun suivi publicitaire ni télémétrie n'est présent.</p>
+  <h2>2. Activation optionnelle de licence Pro (Payhip)</h2>
+  <p>Uniquement si vous saisissez une clé PlumeFR Pro achetée sur Payhip, l'extension contacte <code>https://payhip.com/api/v2/license/*</code> pour vérifier la clé et gérer la limite de 1 appareil actif lors de l'activation, de la désactivation (« Retirer ») ou d'un contrôle périodique (au plus tous les 7 jours). Seule la clé de licence est envoyée.</p>
+  <h2>3. Stockage local sur votre appareil</h2>
+  <p>L'extension utilise exclusivement <code>storage.local</code> pour mémoriser vos préférences (fr-CH / fr-FR, sites exclus, dictionnaire personnel, compteur de corrections et état de votre licence Pro).</p>
+  <h2>4. Autorisations utilisées</h2>
+  <ul>
+    <li><code>storage</code> : sauvegarde locale de vos réglages et de votre dictionnaire personnel.</li>
+    <li><code>contextMenus</code> : menu clic droit « Vérifier avec PlumeFR ».</li>
+    <li><code>activeTab</code> : détection du domaine de l'onglet actif pour le bouton « Activer sur ce site ».</li>
+    <li><code>https://payhip.com/*</code> : validation unique et libération des clés de licence Pro (1 appareil).</li>
+    <li><code>http://*/*</code> &amp; <code>https://*/*</code> : correction orthographique et soulignement inline dans les champs texte web.</li>
+  </ul>
+</body>
+</html>
